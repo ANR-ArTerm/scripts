@@ -1,227 +1,279 @@
-xml version="1.0" encoding="UTF-8"?
-xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?
-xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-  schematypens="http://purl.oclc.org/dsdl/schematron"?
-<html>
- <body>
-  <tei xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
-   <teiheader>
-    <filedesc>
-     <titlestmt>
-      <title xml:lang="fra">
-       LA SANTA CASA DE LORETTE DANS LES YEUX D’UNE PRINCESSE PROTESTANTE — Mémoires et lettres de voyage de Sophie de Hanovre
-      </title>
-      <author ref="#SophieDeHanovre">
-       Sophie de Hanovre
-      </author>
-      <respstmt>
-       <name>
-        Béatrice Pascale
-       </name>
-       <resp>
-        Encodage
-       </resp>
-      </respstmt>
-     </titlestmt>
-     <publicationstmt>
-      <publisher>
-      </publisher>
-      <pubplace>
-      </pubplace>
-      <date>
-      </date>
-     </publicationstmt>
-     <sourcedesc>
-      <bibl>
-       <author ref="#SophieDeHanovre">
-        Sophie de Hanovre
-       </author>
-       <title xml:lang="fra">
-        Mémoires et lettres de voyage de Sophie de Hanovre
-       </title>
-       <editor>
-        <persname>
-         Dirk Van der Cruysse
-        </persname>
-       </editor>
-       <editor>
-        <persname>
-         Adeline Lionetto
-        </persname>
-       </editor>
-       <publisher>
-        Fayard
-       </publisher>
-       <pubplace>
-        <persName ref="#ParisMythologie">Paris</persName>
-       </pubplace>
-       <date when="1990">
-        <date when="1990">1990</date>
-       </date>
-      </bibl>
-     </sourcedesc>
-    </filedesc>
-    <profiledesc>
-     <creation>
-      <date>
-      </date>
-     </creation>
-     <langusage>
-      <language ident="fra">
-      </language>
-     </langusage>
-    </profiledesc>
-   </teiheader>
-   <text>
-    <front>
-     <titlepage type="titre">
-      <doctitle>
-       <titlepart type="main">
-        Mémoires et lettres de voyage de Sophie de Hanovre
-       </titlepart>
-      </doctitle>
-      <byline>
-       <docauthor ref="#SophieDeHanovre">
-        Sophie de Hanovre
-       </docauthor>
-      </byline>
-      <docimprint>
-       <pubplace>
-        <persName ref="#ParisMythologie">Paris</persName>
-       </pubplace>
-       <publisher>
-        Fayard
-       </publisher>
-      </docimprint>
-      <docdate when="1990">
-       <date when="1990">1990</date>
-      </docdate>
-     </titlepage>
-    </front>
-    <p>
-     Mémoires et lettres de voyage de Sophie de Hanovre, édités, présentés et annotés par Dirk Van der Cruysse,
-     <persname ref="#ParisMythologie">
+<?xml version="1.0" encoding="utf-8"?>
+xml-model href="../../corpus/tei_arterm.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xmlns:xi="http://www.w3.org/2001/XInclude">
+ <teiHeader>
+  <fileDesc>
+   <titleStmt>
+    <title xml:lang="fra">
+     L’architecture des villas italiennes (c. <date when="1570">1570</date> - c.
+                    <date when="1620">1620</date>)
+    </title>
+    <respStmt>
+     <name>
+      Lisa Pochmalicki
+     </name>
+     <resp>
+      Edition
+     </resp>
+    </respStmt>
+    <respStmt>
+     <name>
+      Béatrice Pascale
+     </name>
+     <resp>
+      Structuration, Balisage, Indexation
+     </resp>
+    </respStmt>
+   </titleStmt>
+   <editionStmt>
+    <edition>
+     Edition numérique réalisée dans le cadre du projet ANR ArTerm.
+    </edition>
+   </editionStmt>
+   <publicationStmt>
+    <publisher>
+     ArTerm
+    </publisher>
+    <date when="2026">
+     <date when="2026">2026</date>
+    </date>
+   </publicationStmt>
+   <sourceDesc>
+    <bibl source="https://doi.org/10.4000/16qf2">
+     <author>
+      N. Audebert
+     </author>
+     ,
+     <title xml:lang="fra">
+      Voyage d’<placeName ref="#Italie">Italie</placeName>
+     </title>
+     , ms. Lansdowne 720, British Library
+    </bibl>
+    <bibl>
+     <author>
+      Michel de Montaigne
+     </author>
+     ,
+     <title xml:lang="fra">
+      Journal du voyage
+                        en <placeName ref="#Italie">Italie</placeName>
+     </title>
+     ,
+     <pubPlace>
       <persName ref="#ParisMythologie">Paris</persName>
-     </persname>
-     , Fayard,
-     <date when="1990">
-      <date when="1990">1990</date>
+     </pubPlace>
+     ,
+     <publisher>
+      <persName ref="#TorquatoTasso">Le</persName>
+                    Jay
+     </publisher>
+     ,
+     <date when="1774">
+      <date when="1774">1774</date>
      </date>
-     .
-    </p>
-    <p>
-     Comme je me rendis avec M. le duc dans cette prétendue sainte chapelle de la dame au nez cassé, il y avait une si grande quantité de lampes, que la fumée et l’ardeur de l’huile me fit mal au cœur. J’étais obligée de sortir pour me remettre et m’asseoir à l’église qui entoure la sainte chapelle. Un des officiers de
-     <persname ref="#Marie">
-      <persName ref="#Marie">la Vierge</persName>
-     </persname>
-     m’accosta et me dit que c’était peu de chose pour elle de remettre une tête coupée, mais qu’un homme sviscerato qui tenait toutes ses entrailles entre ses mains en avait été guéri dans un instant. Comme j’étais remise, la curiosité me fit entrer une seconde fois auprès de
-     <persname ref="#Marie">
-      <persName ref="#Marie">la Vierge</persName>
-     </persname>
-     . On me montra un portrait qu’on disait être de la main de
-     <persname ref="#SaintLuc">
-      <persName ref="#SaintLuc">saint Luc</persName>
-     </persname>
-     . Si cela était vrai, il était fort méchant peintre. Ensuite je vis les écuelles dans lesquelles Notre Seigneur avait mangé étant petit. Je fis sortir de son sérieux le prêtre qui les montra en le regardant fixement, d’une manière qu’il vit bien que je n’en croyais rien. Il avait assurément sujet de rire de ce qu’il pouvait gagner de l’argent d’une manière si facile. Il y avait dans cette maison un grand ange d’argent de la grandeur d’un homme, qui se tournait vers
-     <persname ref="#Marie">
-      <persName ref="#Marie">la Vierge</persName>
-     </persname>
-     ; il tenait le Dauphin de
-     <placename ref="#France">
-      <placeName ref="#France">France</placeName>
-     </placename>
-     sur les bras. La reine Anne d’
-     <placename ref="#Autriche">
-      <placeName ref="#Autriche">Autriche</placeName>
-     </placename>
-     en avait fait présent à
-     <persname ref="#Marie">
-      <persName ref="#Marie">la Vierge</persName>
-     </persname>
-     avec ces paroles écrites en grandes lettres : « De vous je l’ai eu, à vous je le rends. » J’y vis aussi un cœur de diamants de la reine d’
-     <placename ref="#Angleterre">
-      <placeName ref="#Angleterre">Angleterre</placeName>
-     </placename>
-     <persname ref="#Marie">
-      <persName ref="#Marie">Marie</persName>
-     </persname>
-     de Bourbon, avec ces paroles : « Parce que je l’aime, je vous le donne. »
-     <lb>
-     </lb>
-     Je n’ai pas trouvé le trésor de
-     <persname ref="#Marie">
-      <persName ref="#Marie">la Vierge</persName>
-     </persname>
-     si riche que celui de Saint-
-     <persname ref="#Bacchus">
-      <persName ref="#Bacchus">Denis</persName>
-     </persname>
-     . La raison est que le pape en fait souvent fondre les meilleures pièces, et l’on me disait que cette même année il en avait vendu pour cent mille écus pour acheter des terres pour
-     <persname ref="#Marie">
-      <persName ref="#Marie">la Vierge</persName>
-     </persname>
-     , pour mieux entretenir sa cour. Car elle a tous ses officiers et son carrosse à six chevaux, dont elle ne se servit pourtant pas pour sortir du lieu où elle est. Car pour avoir voulu rester toujours à
-     <placename ref="#Loreto">
-      <placeName ref="#Loreto">Lorette</placeName>
-     </placename>
-     , elle avait commandé aux anges de l’y porter, qui volèrent avec elle et toute sa maison de Jérusalem jusqu’à
-     <placename ref="#Loreto">
-      <placeName ref="#Loreto">Lorette</placeName>
-     </placename>
-     , à ce que la légende dit.
-    </p>
-    <p>
-     Lettre écrite de
-     <placename ref="#Rome">
-      <placeName ref="#Rome">Rome</placeName>
-     </placename>
-     , le 1er de novembre
-     <date when="1664">
-      <date when="1664">1664</date>
-     </date>
-     , à son frère l’électeur palatin Karl Ludwig
-    </p>
-    <p>
-     […]
-     <lb>
-     </lb>
-     Il faut à présent que je vous raconte un peu les raretés que j’ai vues dans mon voyage. Nous arrivâmes le soir fort tard à
-     <placename ref="#Loreto">
-      <placeName ref="#Loreto">Lorette</placeName>
-     </placename>
-     et le lendemain, après avoir bien dormi et bien mangé […], nous allâmes faire la visite à la
-     <persname ref="#Marie">
-      <persName ref="#Marie">Madonna</persName>
-     </persname>
-     dans sa maison qui était toute remplie de lampes d’or et d’argent, dont la fumée me pensait étouffer, car j’étais trop bonne huguenote pour vouloir donner de mon encens à
-     <persname ref="#Marie">
-      <persName ref="#Marie">la Vierge</persName>
-     </persname>
-     . Et ne pouvant respirer l’air ni par en haut ni par en bas, je me serais sans doute évanouie si je ne fusse allée au temple avec mon encensoir, ce qui était plus convenable à ma religion, ayant été pratiquée par vous du temps passé comme un exemple de piété.
-     <lb>
-     </lb>
-     En attendant, je considérais la belle maison de marbre qui est à l’alentour de la Santa Casa, dont les statues sont admirables, et après je rentrais dans la petite maison pour achever ma visite.
-     <persname ref="#Marie">
-      <persName ref="#Marie">La Vierge</persName>
-     </persname>
-     était toute noire de fumée ; il n’y avait que son nez un peu blanc et cassé pour avoir touché tant de médailles et de chapelets. On disait qu’elle avait été faite de la main de
-     <persname ref="#SaintLuc">
-      <persName ref="#SaintLuc">saint Luc</persName>
-     </persname>
-     , comme aussi un portrait qu’il y avait de Notre Seigneur. Si cela est vrai, il est fort méchant sculpteur et peintre ! Les moindres miracles qui arrivent en ce lieu-là, à ce qu’ils disent, c’est de remettre des têtes entièrement coupées et guérir des personnes qui portaient leurs entrailles dans la main. Mais celui que j’y trouve le plus grand, c’est de voir que tant de sots et tant de sottes lui donnent de très beaux présents.
-     <lb>
-     </lb>
-     J’allais voir son trésor où je trouvais entre autres belles choses le cœur de la reine d’
-     <placename ref="#Angleterre">
-      <placeName ref="#Angleterre">Angleterre</placeName>
-     </placename>
-     d’or et de diamants qui s’ouvrait, où on la vit admirablement bien faite en émail avec son cœur brûlant dans la main, qu’elle présentait à
-     <persname ref="#Marie">
-      <persName ref="#Marie">la Vierge</persName>
-     </persname>
-     avec ces mots latins : « Parce que je l’aime, je vous le donne. » Tout le trésor ensemble n’est pas de si grande valeur comme l’on dit, car la dite dame est fort ménagère et vend souvent des pierreries et de la vaisselle pour acheter des terres, et depuis peu elle en a eu pour cent et vingt mille écus.
-    </p>
-   </text>
-  </tei>
- </body>
-</html>
+     , 3 tomes en 2 volumes.
+    </bibl>
+   </sourceDesc>
+  </fileDesc>
+  <profileDesc>
+   <xi:include href="../../corpus/IndexPersonnes.xml" xpointer="element(/1/1)"/>
+   <xi:include href="../../corpus/IndexLieux.xml" xpointer="element(/1/1)"/>
+  </profileDesc>
+ </teiHeader>
+ <text>
+  <front>
+   <titlePage type="titre">
+    <docTitle>
+     <titlePart type="main">
+      Voyager, c’est traduire
+     </titlePart>
+    </docTitle>
+    <docImprint>
+     <pubPlace/>
+    </docImprint>
+    <docDate/>
+   </titlePage>
+  </front>
+  <body>
+   <p>
+    1/ Nicolas Audebert, Voyage d’<placeName ref="#Italie">Italie</placeName>, <date when="1574">1574</date>-<date when="1578">1578</date>. Première description détaillée et
+                techniquement correcte de l’orgue hydraulique de la villa d’Este.
+   </p>
+   <p>
+    Passant à côté et derrière cette muraille, on entre par un petit portail dans une
+                place carrée, close de petits murs, à un bout de laquelle est la fontaine des Orgues
+                qui surpasse entièrement les autres précédentes, non pour les enrichissements
+                d’icelle mais pour l’artifice et les secrets ingénieux qui y sont. Cette fontaine
+                est plus rustique que bien ornée, ayant le bas comme un rocher, et au pied de
+                celui-ci une fosse faite en forme de trois demi-cercles. Plus haut il y a une statue
+                moderne qui n’est que de pierre et en façon d’un Terme, qui représente Nature, et
+                qui donne aussi son autre nom à la fontaine. <persName ref="#TorquatoTasso">Le</persName> haut de cette statue est une tête de
+                femme, sans aucun bras, laquelle a le corps tout couvert de grosses mamelles
+                tombantes l’une sur l’autre, et le reste, au lieu de jambes, est un pilier carré qui
+                vient en pointe et diminuant vers le bas. Derrière cette statue passent
+                vingt-deux tuyaux d’orgue qui s’élèvent dans une petite fenêtre voûtée. Cet orgue,
+                sans l’aide de personne, joue une chanson de musique avec toutes ses parties, non
+                moins bien et mélodieusement, avec ses mesures et fredons, que pourrait le faire le
+                plus excellent joueur. Mais, pour rendre cela plus admirable, on refuse à la plupart
+                des visiteurs de leur faire voir l’artifice. Toutefois, je reçus cette faveur que
+                tout me fut communiqué et j’allai aux lieux les plus secrets où je remarquai avec un
+                soin particulier tous les mouvements et les moyens de cette ingénieuse et admirable
+                invention, que je décrirai ici selon ce que j’ai vu. Sous cette forme de rocher
+                et cette structure de fontaine, il y a une petite chambre souterraine, comme une
+                caverne, laquelle est recouverte d’une voûte, et il n’y a aucune ouverture, sauf
+                au-dessus, sur un côté de la voûte qui est percé pour permettre le passage d’un
+                homme. Pour y entrer, il faut soulever une grosse pierre carrée qui ferme cette
+                ouverture avec une telle précision que l’air ne peut ni y entrer ni en sortir. De
+                là, nous descendîmes avec une échelle en cette chambrette. D’un côté, il y a un gros
+                canal de plomb qui vient d’en haut et qui s’ouvre en-dessous de la voûte, jetant
+                l’eau en grande abondance et avec force, laquelle se déversant dans la chambre avec
+                une véhémente agitation produit du vent qui demeure enfermé et bien enserré
+                là-dedans quand on a bouché le lieu par où on y entre. De plus, l’eau qui est tombée
+                ne trouvant d’autre issue pour s’écouler qu’un canal de bien moindre grosseur que
+                celui d’en haut, et qui ne peut ainsi suffire à faire sortir l’abondance d’eau, il
+                advient qu’une bonne partie de cette eau demeure en cette chambrette et enserre
+                encore plus le vent en s’élevant et s’enflant peu à peu. Qui plus est, le canal du
+                haut par lequel l’eau tombe donne sur une roue de fer formée de petites ailes et
+                platines de la façon d’une roue de moulin à eau qui, se mettant à tourner, augmente
+                encore le vent par son mouvement. En tournant cette roue en fait aussi tourner une
+                autre qui est proche, en fer comme la précédente, et de même hauteur, c’est-à-dire
+                de quatre ou cinq pieds de diamètre. Mais celle-ci est différente car elle est fort
+                large, d’environ trois pieds, et elle est recouverte de fer comme une longue lame.
+                Sur le dessus, il y a une grande quantité de petites pièces de fer dressées et
+                soudées pour demeurer droites, certaines sont plus grandes, d’autres plus petites ou
+                moyennes ; elles servent pour les mesures, les pauses, les longues, les brèves, les
+                demi-brèves, les croches, les soupirs et les autres choses requises et nécessaires
+                en musique. En haut de la voûte, il y a vingt-deux petits trous auxquels correspond
+                à chacun un tuyau d’orgue, mais chaque ouverture demeure toujours bouchée par le
+                moyen d’un petit morceau de fer blanc appliqué contre chaque trou et tuyau d’orgue.
+                Ce morceau de fer blanc n’est pas plus grand qu’une pièce d’argent, il est coupé en
+                carré et un peu creux au centre afin que la force du vent enfermé le presse
+                davantage et tienne le trou mieux bouché. De plus, chaque pièce de fer blanc est
+                soudée au bout d’une longue verge de fer dont l’autre extrémité est placée en face
+                de cette large roue et seulement séparée de celle-ci à la distance d’un doigt. L’un
+                des deux bouts est dirigé vers le bas et l’autre vers le haut par le moyen d’une
+                autre verge de fer attachée à la voûte, qui tient cette plus longue baguette
+                suspendue comme en équilibre. Un des côtés est quelque plus pesant que l’autre pour
+                toujours tirer en direction du bas vers la roue, et l’autre, où est attachée la
+                pièce de fer blanc, permet de toujours tenir les ouvertures bouchées. Tout cela
+                étant ainsi disposé, la première roue, se mettant à tourner, fait par la même
+                occasion tourner celle attenante, laquelle produit toute la musique, car elle
+                comporte – comme il a été dit ci-dessus – ses mesures, brèves, longues et autres
+                parties de musique. En tournant, quelqu’une de ces mesures, qui sont élevées sur la
+                roue de plus d’un bon doigt, rencontre le bout d’une des tiges de fer suspendues et
+                la soulève un peu, si bien que pendant son passage l’autre bout en hauteur s’abaisse
+                et ouvre le trou dans lequel le vent entre et s’engouffre, faisant sonner le tuyau
+                d’orgue. Semblablement les autres mesures suivent le même ordre et chaque pièce de
+                fer est appliquée sur la roue. Par ce moyen, le son du tuyau dure tant qu’il y entre
+                du vent, c’est-à-dire plus ou moins selon la pièce qui touche le bout de la verge de
+                fer, soit une brève soit une longue. Voici en somme tout le secret et l’artifice de
+                cette fontaine. Pendant que cette musique dure, il y a un Rossignol qui ne
+                cesse de chanter par le moyen d’un tuyau, lequel reçoit par une extrémité du vent de
+                cette caverne et trempe par une autre en un petit vase plein d’eau. Ces orgues
+                ne jouent qu’une seule chanson de musique, qui est en cinq parties, fort longue et
+                très mélodieuse. Mais celui qui les fabriqua connaissait le moyen de leur faire
+                jouer toutes les chansons qu’il lui plaisait, arrangeant premièrement toutes les
+                verges de fer suspendues pour les faire correspondre à telle mesure qui était
+                nécessaire. Et je ne veux aussi oublier de remarquer que celui qui fabriqua toutes
+                ces fontaines était un Français, lequel avait alors un neveu avec lui qui est
+                demeuré après la mort de son oncle et qui gouverne encore toutes ces fontaines.
+                Lorsque la musique est terminée, on tire une petite corde qui débouche quelques
+                conduits et alors, en un instant, une très grande quantité d’eau commence à sortir
+                tout autour de la roche – il s’agit de l’eau qui était enfermée et retenue dans
+                cette caverne et ses environs – si bien que cela ressemble véritablement à une
+                tempête et à un orage à cause du grand bruit qui est produit par la force et par
+                l’impétuosité avec laquelle l’eau est poussée, jaillissant du bas de la terre, et
+                s’élance en l’air de la hauteur de deux lances. Puis à la fin, l’eau vient s’apaiser
+                et couler tout doucement selon son cours ordinaire ; cet effet est appelé le
+                Déluge. Durant ce déluge, il y a au milieu de cette eau un Triton de pierre qui
+                tient une trombe, laquelle celui-ci fait résonner d’un son enroué qui continue tant
+                que la tempête et l’orage durent. Alors que le son commence premièrement en un
+                murmure, et augmente peu à peu jusqu’à ce qu’il atteigne sa force maximale, il
+                s’apaise ensuite peu à peu et, à la fin, il ne produit plus qu’un gargouillement et
+                murmure qui semble provenir de fort loin, comme si le Triton s’en était allé.
+   </p>
+   <p>
+    2/ Michel de Montaigne, Journal de voyage, Description de Caprarola.
+   </p>
+   <p>
+    De là, en suivant la route de droite, nous tombâmes sur Caprarola, Palais du Cardinal
+                Farnese : il jouit d’une très grande renommée en <placeName ref="#Italie">Italie</placeName>. Je n’ai vu aucun palais en
+                <placeName ref="#Italie">Italie</placeName> qui lui soit comparable. Il est entouré d’un grand fossé creusé dans le tuf.
+                <persName ref="#TorquatoTasso">Le</persName> bâtiment, en dessus, a la forme d’une terrasse : on ne voit pas les tuiles. La
+                forme est pentagonale, mais elle paraît carrée à l’œil nu. À l’intérieur, l’édifice
+                est parfaitement circulaire, avec de larges couloirs tout autour, tous voûtés et
+                peints sur tous les côtés. Les chambres sont toutes carrées. <persName ref="#TorquatoTasso">Le</persName> bâtiment est très
+                grand. Les pièces fort belles. Parmi elles, il y en a une admirable, où, sur la
+                voûte supérieure (car le bâtiment est entièrement voûté) on voit le globe céleste
+                avec toutes ses figures. Sur les murs tout autour, le globe terrestre, les régions
+                et la cosmographie ; tous sont peints très richement à même le mur. Dans plusieurs
+                autres lieux, l’on voit peintes les actions les plus nobles du pape <persName ref="#PaulIII">Paul III</persName> et de
+                la maison Farnèse. Les personnes sont représentées avec une telle fidélité que
+                lorsque l’on voit un portrait de notre connétable ou de la reine mère ou de ses fils
+                Charles, Henri, du duc d’Alençon, ou de la reine de <placeName ref="#Navarre">Navarre</placeName>, elles sont
+                immédiatement reconnues par ceux qui les ont vus. Il en va de même pour le roi
+                François, <persName ref="#HenriII">Henri II</persName>, Pierre Strozzi et d’autres. Dans la même salle, aux deux
+                extrémités, on peut voir d’un côté l’effigie du roi <persName ref="#HenriII">Henri II</persName>, à la place la plus
+                honorable, sous laquelle se trouve l’inscription « Conservatore di Casa Farnese » ;
+                de l’autre côté, celle du roi Philippe, dont l’inscription dit : « Per li molti beni
+                da Lui ricevuti ». Il y a aussi plusieurs choses remarquables et belles à
+                l’extérieur du palais. Entre autres, une grotte qui, projetant de l’eau dans un
+                petit lac, évoque avec art à la vue et à l’ouïe la chute d’une pluie très naturelle.
+                <persName ref="#TorquatoTasso">Le</persName> site est stérile et alpestre. L’eau de ses fontaines doit être puisée depuis
+                Viterbe, à huit milles de là.
+   </p>
+   <p>
+    3/ Michel de Montaigne, Journal de voyage. Description de l’orgue hydraulique de la
+                villa d’Este. Là se voit ce fameux palais et jardin du Cardinal de <placeName ref="#Ferrare">Ferrare</placeName> :
+                c’est une très belle pièce, mais imparfaite en plusieurs parties, et l’ouvrage ne
+                s’en continue plus par le Cardinal présent. J’y considérai toutes les choses fort
+                particulièrement ; j’essaierai de les peindre ici, mais il y a des livres et des
+                peintures publiques sur ce sujet. Ce rejaillissement d’une infinité de surgeons
+                d’eau bridés et élancés par un seul ressort qu’on peut remuer de fort loin, je
+                l’avais vu ailleurs lors de mon voyage, et à <persName ref="#Masaccio">Florence</persName>, et à Augsbourg, comme il a
+                été dit ci-dessus. La musique des orgues, qui est une vraie musique produite par des
+                orgues naturels, jouant toutefois toujours une même mélodie, se fait par le moyen de
+                l’eau qui tombe avec une grande violence dans une cave ronde, voûtée, et qui agite
+                l’air qui y est, et le contraint à gagner, pour sortir, les tuyaux des orgues et lui
+                fournir du vent. Une autre eau poussant une roue dentée, fait battre suivant un
+                certain ordre le clavier des orgues ; on y entend aussi le son imité de trompettes.
+                Ailleurs, on entend le chant des oiseaux, qui sont de petites flûtes de bronze qu’on
+                voit dans les jeux d’orgues, et rendent un son pareil à celui des petits pots de
+                terre pleins d’eau dans lesquels les petits enfants soufflent dans le bec, cela par
+                artifice pareil aux orgues. Puis, grâce à d’autres ressorts, on fait remuer un
+                hibou, qui, se présentant sur le haut de la roche, fait soudain cesser cette
+                harmonie, les oiseaux étant effrayés par sa présence, et puis leur laisse à nouveau
+                la place : cela se produit ainsi alternativement, tant qu’on veut. Ailleurs, il sort
+                comme un bruit de coups de canon ; ailleurs, un bruit plus dru et menu, comme des
+                arquebusades : cela se produit par une chute d’eau soudaine dans des canaux lorsque
+                l’air s’agite en même temps pour sortir et engendre ce bruit. De toutes ces
+                inventions ou pareilles, sur ces mêmes raisons de nature, j’en ai vu ailleurs.
+   </p>
+   <p>
+    4/ Michel de Montaigne, Journal de voyage, Description de la fontaine pyramidale de
+                la ville Lante.
+   </p>
+   <p>
+    Bagnaia, lieu du Cardinal Gambara, très orné et bien décoré de fontaines, entre
+                autres choses. À cet égard, il paraît non seulement égaler, mais surpasser Pratolino
+                et <placeName ref="#Tivoli">Tivoli</placeName>. Tout d’abord, il y a une fontaine d’eau vive, ce que n’a pas <placeName ref="#Tivoli">Tivoli</placeName> ;
+                l’eau y est si abondante (ce qui n’est pas le cas à Pratolino) qu’elle suffit à
+                d’infinis desseins. M. Thomas de <placeName ref="#Sienne">Sienne</placeName>, qui a dirigé l’ouvrage de <placeName ref="#Tivoli">Tivoli</placeName>, du moins
+                la majeure partie, conduit aussi celui-ci qui n’est pas encore achevé. Ajoutant
+                toujours de nouvelles inventions aux anciennes, il a mis dans ce dernier travail
+                beaucoup plus d’art, de beauté et de grâce. Parmi les mille autres membres de cet
+                excellent corps, on voit une haute pyramide, qui projette de l’eau de plusieurs
+                manières différentes : ici elle monte, là elle descend. Autour de cette pyramide, il
+                y a quatre petits lacs beaux, clairs, purs et gorgés d’eau. Au milieu de chacun, se
+                trouve une nacelle en pierre avec deux arquebusiers, qui tirent de l’eau et la
+                lancent avec leurs arbalètes contre la pyramide : il y a aussi une trompette dans
+                chaque nacelle qui tire de l’eau. On se promène autour de ces lacs et de cette
+                pyramide par de très belles allées avec des murets de belles pierres, travaillés de
+                façon précieuse. D’autres personnes préférèrent d’autres parties de la villa. <persName ref="#TorquatoTasso">Le</persName>
+                palais est petit, mais soigné et agréable. Il est certain, suivant mes
+                connaissances, que ce lieu l’emporte de loin sur beaucoup d’autres pour l’usage et
+                l’emploi des eaux.
+   </p>
+  </body>
+ </text>
+</TEI>
