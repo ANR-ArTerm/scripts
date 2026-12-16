@@ -31,7 +31,7 @@ JSON_PATH = Path("export-data.json")
 
 # True  : simulation, rien n'est modifié (affiche seulement ce qui changerait)
 # False : applique réellement les modifications
-DRY_RUN = True
+DRY_RUN = False
 
 # True : crée un fichier .bak à côté de chaque fichier modifié
 BACKUP = True
