@@ -1409,6 +1409,2441 @@
                     ]
                 ]
             }
+        },
+        {
+            "id": "14061332/F48XDIXC",
+            "type": "book",
+            "citation-key": "Odyssee",
+            "title": "Odyssée",
+            "author": [
+                {
+                    "family": "Homère",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/3E2R3CE9",
+            "type": "book",
+            "citation-key": "TheophrasteHistoriaPlantarum",
+            "title": "Historia plantarum",
+            "author": [
+                {
+                    "family": "Théophraste",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/ASTRG52B",
+            "type": "book",
+            "citation-key": "PlutarqueSimposi",
+            "title": "Simposi",
+            "author": [
+                {
+                    "family": "Plutarque",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/362DAW33",
+            "type": "book",
+            "citation-key": "AriostoOrlandoFurioso",
+            "title": "Orlando Furioso",
+            "author": [
+                {
+                    "family": "Ariosto",
+                    "given": "Ludovico"
+                }
+            ]
+        },
+        {
+            "id": "14061332/E3XSH6W2",
+            "type": "book",
+            "citation-key": "RufinHistoriaEcclesiastica",
+            "title": "Historia Ecclesiastica",
+            "author": [
+                {
+                    "family": "Tyrannius Rufinus",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/6QV5BM6B",
+            "type": "book",
+            "citation-key": "EuripideLesPhéniciennes",
+            "title": "Les Phéniciennes",
+            "author": [
+                {
+                    "family": "Euripide",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/M7WLJHFD",
+            "type": "book",
+            "call-number": "Tolbiac - Réserve - Magasin - V-8909",
+            "citation-key": "vitruveArchitectureOuArt1618",
+            "language": "fre",
+            "note": "titre à encadr. et fig. gr. sur bois, carte, portrait gr. in-4. Réédition de l'ouvrage précédent, sans la dissertation de Jean Goujon, mais avec la\n      Vie de Vitruve par Filandrier et le portrait de ce dernier.",
+            "number-of-pages": "391",
+            "publisher": "J. de Tournes",
+            "publisher-place": "Cologny",
+            "source": "BnF Catalogue général (http:// catalogue.bnf.fr)",
+            "title": "Architecture, ou Art de bien bâtir de Marc Vitruve Pollion mis de latin en françois       par Jean Martin,... au roy très-chrestien Henry II",
+            "URL": "http://gallica.bnf.fr/ark:/12148/bpt6k85630d",
+            "author": [
+                {
+                    "family": "Vitruve",
+                    "given": ""
+                },
+                {
+                    "family": "Philandrier",
+                    "given": "Guillaume"
+                }
+            ],
+            "translator": [
+                {
+                    "family": "Martin",
+                    "given": "Jean"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2026,
+                        9,
+                        23
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1618
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/6VM7MZ72",
+            "type": "book",
+            "citation-key": "CaesiusMineralogia",
+            "title": "Mineralogia",
+            "author": [
+                {
+                    "family": "Cæsius",
+                    "given": "Bernardus"
+                }
+            ]
+        },
+        {
+            "id": "14061332/QSV6AMJ9",
+            "type": "book",
+            "citation-key": "ancienTestament",
+            "title": "Ancien Testament"
+        },
+        {
+            "id": "14061332/7Z9P5RQW",
+            "type": "book",
+            "citation-key": "SaintJeromeEpistulae",
+            "title": "Epistulae",
+            "author": [
+                {
+                    "family": "Saint Jérôme",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/6J5KPPCI",
+            "type": "book",
+            "citation-key": "DioscorideMateriaMedica",
+            "title": "De Materia Medica",
+            "author": [
+                {
+                    "family": "Dioscoride",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/4JWBQ9N9",
+            "type": "book",
+            "citation-key": "AgricolaFossilium",
+            "title": "De Natura Fossilium",
+            "author": [
+                {
+                    "family": "Agricola",
+                    "given": "Georgius"
+                }
+            ],
+            "original-date": {
+                "date-parts": [
+                    [
+                        1546
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/I6MKHH65",
+            "type": "book",
+            "citation-key": "TheophrasteLapidibus",
+            "title": "De lapidibus",
+            "author": [
+                {
+                    "family": "Theophraste",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/5TS87RAK",
+            "type": "book",
+            "call-number": "8 A 1876",
+            "citation-key": "VitruveArchitetturaBarbaro",
+            "ISBN": "978-88-85699-41-0",
+            "language": "ita",
+            "number-of-pages": "506",
+            "publisher": "Edizioni Librarie siciliane Bardi",
+            "publisher-place": "Santa Cristina Gela Roma",
+            "source": "inha-fr.primo.exlibrisgroup.com",
+            "title": "I dieci libri dell'architettura",
+            "author": [
+                {
+                    "family": "Vitruve",
+                    "given": ""
+                }
+            ],
+            "contributor": [
+                {
+                    "family": "Daniele",
+                    "given": "Barbaro"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1993
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/NH4IMREN",
+            "type": "book",
+            "citation-key": "BoodtLapidum",
+            "title": "Gemmarum et lapidum historia",
+            "author": [
+                {
+                    "family": "de Boodt",
+                    "given": "Anselmus Boetius"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1609
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/DUTWZQWI",
+            "type": "book",
+            "citation-key": "liviusUrbeConditaLib1958",
+            "language": "latino",
+            "shortTitle": "Ab urbe condita",
+            "source": "COinS",
+            "title": "Ab urbe condita",
+            "title-short": "Ab urbe condita",
+            "author": [
+                {
+                    "family": "Tite-Live",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/FJE7TC4E",
+            "type": "book",
+            "citation-key": "horaceArsPoetica",
+            "title": "Ars Poetica",
+            "author": [
+                {
+                    "family": "Horace",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/TGG22LV2",
+            "type": "book",
+            "citation-key": "ActesApotres",
+            "title": "Actes des Apôtres"
+        },
+        {
+            "id": "14061332/B897JQV8",
+            "type": "manuscript",
+            "abstract": "Vitellionis perspectiva. -- 1401-1500 -- manuscrits",
+            "citation-key": "VitellionisPerspectiva1401",
+            "genre": "manuscript",
+            "language": "FR",
+            "license": "domaine public",
+            "source": "gallica.bnf.fr",
+            "title": "Vitellionis perspectiva",
+            "URL": "https://gallica.bnf.fr/ark:/12148/btv1b9078219h",
+            "author": [
+                {
+                    "family": "Vitellion",
+                    "given": ""
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2026,
+                        6,
+                        2
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        "1401"
+                    ]
+                ],
+                "season": "1500"
+            }
+        },
+        {
+            "id": "14061332/XEBFJ75F",
+            "type": "book",
+            "citation-key": "EuclidePerspective",
+            "title": "Perspective",
+            "author": [
+                {
+                    "family": "Euclide",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/LCNEM8PW",
+            "type": "book",
+            "citation-key": "LucreceDeRerumNatura",
+            "title": "De Rerum Natura",
+            "author": [
+                {
+                    "family": "Lucrèce",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/YWPNEX2Q",
+            "type": "book",
+            "citation-key": "AndreaPalladioCommentari2007",
+            "language": "Italiano",
+            "note": "Context Object: url_ver=Z39.88-2004&ctx_enc=info%3Aofi%2Fenc%3AUTF-8&rfr_id=info%3Asid%2FBinP+-+Biblioteche+in+Polo%3Acoins&rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook&rft.btitle=Andrea+Palladio.+I+commentari+di+Giulio+Cesare&rft.date=2007&rft.language=Italiano",
+            "source": "COinS",
+            "title": "Andrea Palladio. I commentari di Giulio Cesare",
+            "author": [
+                {
+                    "family": "Cesare",
+                    "given": "Giulio"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        2007
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/EM2HUKAY",
+            "type": "book",
+            "citation-key": "vitruveArchitectura",
+            "title": "De Architectura",
+            "author": [
+                {
+                    "family": "Vitruve",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/LCWL9382",
+            "type": "book",
+            "citation-key": "plineHistoireNaturelle",
+            "title": "Histoire naturelle",
+            "author": [
+                {
+                    "family": "Pline",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/AYBUX4CB",
+            "type": "book",
+            "citation-key": "philostrateIconesOuTableaux",
+            "title": "Icones, ou Tableaux de platte peinture",
+            "author": [
+                {
+                    "family": "Philostrate",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/7KFUQBY3",
+            "type": "book",
+            "citation-key": "apolloniosdepergaConiques",
+            "title": "Coniques",
+            "author": [
+                {
+                    "family": "Apollonios de Perga",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/SW9QWEPB",
+            "type": "book",
+            "citation-key": "platonCratyle",
+            "title": "Cratyle",
+            "author": [
+                {
+                    "family": "Platon",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/A576YLD4",
+            "type": "book",
+            "citation-key": "platonEuthydeme",
+            "title": "Euthydème",
+            "author": [
+                {
+                    "family": "Platon",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/4597GDQ2",
+            "type": "book",
+            "citation-key": "paulEpitreAuxRomains",
+            "title": "Epître aux Romains",
+            "author": [
+                {
+                    "family": "Paul",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/EGDFARZC",
+            "type": "book",
+            "citation-key": "ciceronNaturaDeorum",
+            "title": "De Natura Deorum",
+            "author": [
+                {
+                    "family": "Cicéron",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/9E69XZYB",
+            "type": "book",
+            "citation-key": "virgileEneide",
+            "title": "Eneide",
+            "author": [
+                {
+                    "family": "Virgile",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/7KDLEVS9",
+            "type": "book",
+            "citation-key": "trismegisteAsclepius",
+            "title": "Asclépius",
+            "author": [
+                {
+                    "family": "Trismégiste",
+                    "given": "Hermès"
+                }
+            ]
+        },
+        {
+            "id": "14061332/PV5QD7F5",
+            "type": "book",
+            "citation-key": "Bible",
+            "title": "Bible"
+        },
+        {
+            "id": "14061332/2VG9VU96",
+            "type": "book",
+            "citation-key": "platonLois",
+            "title": "Les Lois",
+            "author": [
+                {
+                    "family": "Platon",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/LU8V2ACJ",
+            "type": "chapter",
+            "citation-key": "depadmosApocalypse",
+            "container-title": "Bible",
+            "title": "Apocalypse",
+            "author": [
+                {
+                    "family": "de Padmos",
+                    "given": "Jean"
+                }
+            ]
+        },
+        {
+            "id": "14061332/AIWFQVVD",
+            "type": "chapter",
+            "citation-key": "aristoteSensuSensibilibus",
+            "container-title": "Parva naturalia",
+            "title": "De sensu et sensibilibus",
+            "author": [
+                {
+                    "family": "Aristote",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/X852D2ZV",
+            "type": "book",
+            "citation-key": "aristoteLame",
+            "title": "De l'âme",
+            "author": [
+                {
+                    "family": "Aristote",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/UTT456GD",
+            "type": "chapter",
+            "citation-key": "dantePurgatorio",
+            "container-title": "Commedia",
+            "title": "Purgatorio",
+            "author": [
+                {
+                    "family": "Dante",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/4XA3ILVP",
+            "type": "book",
+            "citation-key": "aristoteMetaphysique",
+            "title": "Métaphysique",
+            "author": [
+                {
+                    "family": "Aristote",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/MAT9WVED",
+            "type": "chapter",
+            "citation-key": "danteParadiso",
+            "container-title": "Commedia",
+            "title": "Paradiso",
+            "author": [
+                {
+                    "family": "Dante",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/YLIFL2ZE",
+            "type": "book",
+            "citation-key": "aristoteOrganon",
+            "title": "Organon",
+            "author": [
+                {
+                    "family": "Aristote",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/STI3QWHH",
+            "type": "book",
+            "citation-key": "aristoteLinterpretation",
+            "title": "De l'interprétation",
+            "author": [
+                {
+                    "family": "Aristote",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/D8RQQSCU",
+            "type": "book",
+            "citation-key": "platonRepublique",
+            "title": "République",
+            "author": [
+                {
+                    "family": "Platon",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/DARKA5P4",
+            "type": "chapter",
+            "citation-key": "LivreDaniel",
+            "container-title": "Bible",
+            "title": "Livre de Daniel"
+        },
+        {
+            "id": "14061332/VU87A8XU",
+            "type": "book",
+            "citation-key": "LivrePsaumes",
+            "title": "Livre des Psaumes"
+        },
+        {
+            "id": "14061332/G9VBWCSU",
+            "type": "book",
+            "citation-key": "aristoteEthiqueNicomaque",
+            "title": "Ethique à Nicomaque",
+            "author": [
+                {
+                    "family": "Aristote",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/XHBH29KY",
+            "type": "book",
+            "citation-key": "aristotePhysique",
+            "title": "Physique",
+            "author": [
+                {
+                    "family": "Aristote",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/H7EG7YU5",
+            "type": "book",
+            "citation-key": "ciceronTusculanes",
+            "title": "Les Tusculanes",
+            "author": [
+                {
+                    "family": "Cicéron",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/GEAAU67M",
+            "type": "book",
+            "citation-key": "platonPhedon",
+            "title": "Phédon",
+            "author": [
+                {
+                    "family": "Platon",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/4TJ5KPYE",
+            "type": "book",
+            "citation-key": "platonTimee",
+            "title": "Timée",
+            "author": [
+                {
+                    "family": "Platon",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/FYP8I3MX",
+            "type": "chapter",
+            "citation-key": "Genese",
+            "container-title": "Bible",
+            "title": "Genèse"
+        },
+        {
+            "id": "14061332/RJ4CCR87",
+            "type": "book",
+            "citation-key": "danteConvivio",
+            "title": "Convivio",
+            "author": [
+                {
+                    "family": "Dante",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/ZZ3EY5N3",
+            "type": "book",
+            "citation-key": "platonCharmide",
+            "title": "Charmide",
+            "author": [
+                {
+                    "family": "Platon",
+                    "given": ""
+                }
+            ]
+        },
+        {
+            "id": "14061332/P33MRTBV",
+            "type": "chapter",
+            "citation-key": "Ecclesiaste",
+            "container-title": "Bible",
+            "title": "Ecclésiaste"
+        },
+        {
+            "id": "14061332/N9M9KB5F",
+            "type": "book",
+            "citation-key": "vasariVitePiuEccellenti1647",
+            "ISBN": "978-88-7242-254-0",
+            "language": "it",
+            "note": "Google-Books-ID: GyPZ1kLXh84C",
+            "number-of-volumes": "3",
+            "publisher": "presso gli heredi di Evangelista Dozza",
+            "publisher-place": "Bologna",
+            "shortTitle": "Vite",
+            "source": "Google Books",
+            "title": "Delle Vite de’ più Eccellenti Pittori, Scultori et Architetti di Giorgio Vasari, Pittore, & Architetto, Aretino, in questa nuova edizione diligentemente riviste, ricorrette, accresciute d’alcuni Ritratti, & arricchite di postille nel margine. Al serenissimo Ferdinando II Granduca di Toscana",
+            "title-short": "Vite",
+            "URL": "https://books.google.it/books/about/Le_vite_de_pi%C3%B9_eccellenti_pittori_scult.html?id=GyPZ1kLXh84C&redir_esc=y",
+            "author": [
+                {
+                    "family": "Vasari",
+                    "given": "Giorgio"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Manolessi",
+                    "given": "Carlo"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1647
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/8TYHQ8HL",
+            "type": "book",
+            "abstract": "La pratica della perspettiva di Monsignor Daniel Barbaro eletto patriarca d'Aquileia, opera molto utile a pittori, a scultori, & ad architetti. Con due tavole, una de' capitoli principali, l'altra delle cose più notabili contenute nella presente opera -- 1568 -- livre",
+            "citation-key": "barbaroPraticaPerspettivaDi1568",
+            "language": "FR",
+            "license": "domaine public",
+            "source": "gallica.bnf.fr",
+            "title": "La pratica della perspettiva di Monsignor Daniel Barbaro eletto patriarca d'Aquileia, opera molto utile a pittori, a scultori, & ad architetti. Con due tavole, una de' capitoli principali, l'altra delle cose più notabili contenute nella presente opera",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k9928904",
+            "author": [
+                {
+                    "family": "Barbaro",
+                    "given": "Daniele (1513-1570) Auteur du texte"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2026,
+                        6,
+                        2
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1568
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/M3SL5DS3",
+            "type": "book",
+            "citation-key": "palladioLibriArchitettura1750",
+            "language": "Italien",
+            "number-of-pages": "334",
+            "title": "I quattro libri dell’architettura",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k322764c",
+            "author": [
+                {
+                    "family": "Palladio",
+                    "given": "Andrea"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2026,
+                        2,
+                        27
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1750
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/5ZV9JXMD",
+            "type": "book",
+            "citation-key": "vasariVitePiuEccellenti",
+            "title": "Les Vite de' più eccellenti Pittori",
+            "author": [
+                {
+                    "family": "Vasari",
+                    "given": "Giorgio"
+                }
+            ]
+        },
+        {
+            "id": "14061332/2JDYHWWT",
+            "type": "book",
+            "call-number": "70",
+            "citation-key": "baglioneVitePittoriScultori1995",
+            "ISBN": "88-210-0661-1",
+            "language": "ita",
+            "note": "24 cm. Le vol. 1 est le fac-sim. de l'éd. de Rome : Stamperia Andrea Fei, 1642. Index onomastique et index toponomastique dans le vol. III.",
+            "publisher": "Biblioteca apostolica vaticana",
+            "publisher-place": "[1642], Città del Vaticano",
+            "shortTitle": "Le Vite",
+            "source": "French National Library Online Catalog (http://catalogue.bnf.fr)",
+            "title": "Le Vite de' pittori, scultori et architetti: dal pontificato di Gregorio XIII del 1572 in fino a' tempi di papa Urbano Ottavo nel 1642",
+            "title-short": "Le Vite",
+            "author": [
+                {
+                    "family": "Baglione",
+                    "given": "Giovanni"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Hess",
+                    "given": "Jacob"
+                },
+                {
+                    "family": "Röttgen",
+                    "given": "Herwarth"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1995
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/8NDLQMAQ",
+            "type": "book",
+            "abstract": "Le dictionnaire des arts et des sciences. Tome 1 / par M. D. C... -- 1694 -- livre",
+            "citation-key": "corneilleDictionnaireArtsSciences1694",
+            "language": "FR",
+            "license": "conditions spécifiques d'utilisation - Microformes et reprints",
+            "publisher": "chez la veuve de Jean-Baptiste Coignard",
+            "publisher-place": "Paris",
+            "source": "gallica.bnf.fr",
+            "title": "Le dictionnaire des arts et des sciences",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k50507s",
+            "author": [
+                {
+                    "family": "Corneille",
+                    "given": "Thomas"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        2,
+                        4
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1694
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/7JE8B9PE",
+            "type": "book",
+            "abstract": "Dolce, Lodovico. Dialogo di M Lodovico Dolce, nel quale si ragiona delle qualità, diversità, e proprietà de i colori. . In Venetia: Gio. Battista Marchiò Sessa, et Fratelli, 1565\nScanned by Claudio Ruggeri, Opal Libri antichi, University of Turin",
+            "citation-key": "dolceDialogoDiLodovico1565",
+            "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+            "publisher": "Giovan Battista e Marchio Sessa e fratelli",
+            "publisher-place": "Venezia",
+            "source": "Internet Archive",
+            "title": "Dialogo di M. Lodovico Dolce, nel quale si ragiona delle qualità, diversità, e proprietà de i colori",
+            "URL": "http://archive.org/details/imageMA185NarrativaOpal",
+            "author": [
+                {
+                    "family": "Dolce",
+                    "given": "Lodovico"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        2,
+                        4
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1565
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/VJR8Q6EJ",
+            "type": "chapter",
+            "citation-key": "celliniDiscorsoSopraLarte1971",
+            "collection-title": "Classici italiani",
+            "container-title": "Opere di Benvenuto Cellini",
+            "language": "it",
+            "publisher": "UTET",
+            "publisher-place": "Torino",
+            "source": "Google Books",
+            "title": "Discorso sopra l'arte del disegno",
+            "author": [
+                {
+                    "family": "Cellini",
+                    "given": "Benvenuto"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Ferrero",
+                    "given": "Giuseppe Guido"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1971
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/JI5AHQWW",
+            "type": "book",
+            "call-number": "DE-612",
+            "citation-key": "borghiniRiposo1967",
+            "collection-title": "Riproduzioni e documentazioni",
+            "number-of-volumes": "2",
+            "publisher": "Edizioni Labor",
+            "publisher-place": "Milano",
+            "source": "aleph.mpg.de Library Catalog",
+            "title": "Il riposo",
+            "author": [
+                {
+                    "family": "Borghini",
+                    "given": "Raffaello"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Rosci",
+                    "given": "Mario"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1967
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/MPW4BUUI",
+            "type": "book",
+            "abstract": "Bastiment des receptes, contenant trois petites parties de receptaires. La première, traicte de diverses vertus & proprietez des choses. La seconde est, de diverses sortes dodeurs & compositions dicelles. La tierce, comprend aucun secretz médicinaulx,... Plusieurs choses ont este adioustees oultre les précédantes impressions, & déclaration [...] motz que cest -- 1544 -- livre",
+            "citation-key": "BastimentReceptesContenant1544",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "Jacques Bouchet",
+            "publisher-place": "Poitiers",
+            "source": "gallica.bnf.fr",
+            "title": "Bastiment des receptes, contenant trois petites parties de receptaires",
+            "URL": "https://gallica.bnf.fr/ark:/12148/btv1b8626355z",
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        2,
+                        4
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1544
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/AKT9HH6U",
+            "type": "book",
+            "citation-key": "baldinucciVocabolarioToscanoDellarte1681",
+            "language": "it",
+            "publisher": "per Santi Franchi al segno della Passione",
+            "publisher-place": "Firenze",
+            "shortTitle": "Vocabolario toscano dell'arte del disegno",
+            "source": "Google Books",
+            "title": "Vocabolario toscano dell'arte del disegno",
+            "title-short": "Vocabolario toscano dell'arte del disegno",
+            "URL": "https://archive.org/details/vocabolariotosca00bald",
+            "author": [
+                {
+                    "family": "Baldinucci",
+                    "given": "Filippo"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1681
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/JSX7B6P7",
+            "type": "book",
+            "abstract": "Abrégé de la vie de Raphaäl Sanzio... -- 1651 -- livre",
+            "citation-key": "vasariAbregeVieRaphael1651",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "chez l'autheur",
+            "publisher-place": "Paris",
+            "source": "gallica.bnf.fr",
+            "title": "Abregé de la vie de Raphael Sansio d’Urbin, trés excellent peintre & architecte: où il est traitté de ses oeuvres, des stampes qui en ont esté gravées, tant par Marc-Antoine Bolognois qu’autres excellent graveurs",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1503469p",
+            "author": [
+                {
+                    "family": "Vasari",
+                    "given": "Giorgio"
+                }
+            ],
+            "translator": [
+                {
+                    "family": "Daret",
+                    "given": "Pierre"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1651
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/HELFN38N",
+            "type": "book",
+            "call-number": "Tolbiac - Rez de Jardin - Littérature et art - Magasin - 2012-352715",
+            "citation-key": "vinciTrattatoPitturaTraitte2012",
+            "ISBN": "978-2-251-44429-1",
+            "language": "fre ita",
+            "publisher": "les Belles lettres",
+            "publisher-place": "Paris",
+            "shortTitle": "Traitté de la peinture",
+            "source": "BnF Catalogue général (http://catalogue.bnf.fr)",
+            "title": "Trattato della pittura/Traitté de la peinture",
+            "title-short": "Traitté de la peinture",
+            "author": [
+                {
+                    "family": "Vinci",
+                    "given": "Léonard de"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Sconza",
+                    "given": "Anna"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        2012
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/GDMYGVJJ",
+            "type": "book",
+            "citation-key": "monierHistoireArtsQui1698",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "chez Pierre Geffart",
+            "publisher-place": "Paris",
+            "source": "gallica.bnf.fr",
+            "title": "Histoire des arts qui ont rapport au dessein",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k74873s",
+            "author": [
+                {
+                    "family": "Monier",
+                    "given": "Pierre"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        4,
+                        29
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1698
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/MCIUXL24",
+            "type": "book",
+            "citation-key": "passeriKuenstlerbiographienLibroVite1934",
+            "language": "ger",
+            "note": "Texted. ital., Einl. in dt. Sprache",
+            "publisher": "Keller",
+            "publisher-place": "Leipzig und Wien",
+            "shortTitle": "Die Künstlerbiographien",
+            "source": "aleph.mpg.de Library Catalog",
+            "title": "Die Künstlerbiographien (Il libro delle vite de pittori, scultori et architetti)",
+            "title-short": "Die Künstlerbiographien",
+            "author": [
+                {
+                    "family": "Passeri",
+                    "given": "Giovanni Battista"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Hess",
+                    "given": "Jacob"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1934
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/I5ZTF478",
+            "type": "book",
+            "citation-key": "passeriVitePittoriScultori1772",
+            "language": "it",
+            "publisher": "Gregorio Settari",
+            "publisher-place": "Roma",
+            "shortTitle": "Vite de pittori, scultori ed architetti",
+            "source": "Google Books",
+            "title": "Vite de pittori, scultori ed architetti che anno lavorato in Roma, morti dal 1641 fino al 1673",
+            "title-short": "Vite de pittori, scultori ed architetti",
+            "author": [
+                {
+                    "family": "Passeri",
+                    "given": "Giovanni Battista"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1772
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/PZ2JG3QA",
+            "type": "book",
+            "abstract": "Songe énigmatique sur la peinture universelle , fait par H. P. P. P., Tolosain -- 1658 -- livre",
+            "citation-key": "paderSongeEnigmatiquePeinture1658",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "Aranud Colomiez",
+            "publisher-place": "Toulouse",
+            "shortTitle": "Songe énigmatique sur la peinture universelle",
+            "source": "gallica.bnf.fr",
+            "title": "Songe énigmatique sur la peinture universelle, fait par H. P. P. P. Tolosain",
+            "title-short": "Songe énigmatique sur la peinture universelle",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1118908",
+            "author": [
+                {
+                    "family": "Pader",
+                    "given": "Hilaire"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        4,
+                        23
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1658
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/G3VM6XBC",
+            "type": "book",
+            "citation-key": "armeniniDeveriPrecettiPittura1988",
+            "collection-title": "I Millenni",
+            "ISBN": "978-88-06-11373-5",
+            "language": "ita",
+            "note": "pl. 22 cm.",
+            "publisher": "[1587], Einaudi",
+            "publisher-place": "Torino",
+            "title": "De'veri precetti della pittura",
+            "author": [
+                {
+                    "family": "Armenini",
+                    "given": "Giovanni Battista"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Gorreri",
+                    "given": "Marina"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1988
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/WCZJLTL9",
+            "type": "book",
+            "abstract": "L'art de peinture , de Charles-Alphonse Du Fresnoy, traduit en françois, avec des remarques... [par Roger de Piles] -- 1668 -- livre",
+            "citation-key": "dufresnoyLartPeintureCharlesAlphonse1668",
+            "license": "domaine public",
+            "publisher": "Nicolas l'Anglois",
+            "publisher-place": "Paris",
+            "shortTitle": "L'art de peinture",
+            "source": "gallica.bnf.fr",
+            "title": "L'art de peinture de Charles-Alphonse Du Fresnoy, traduit en françois",
+            "title-short": "L'art de peinture",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k111079h",
+            "author": [
+                {
+                    "family": "Dufresnoy",
+                    "given": "Charles-Alphonse"
+                }
+            ],
+            "translator": [
+                {
+                    "family": "Piles",
+                    "given": "Roger de"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        2,
+                        4
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1668
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/982R24WW",
+            "type": "manuscript",
+            "archive": "Biblioteca Medicea Laurenziana",
+            "archive_location": "ms. Ashburnham 1212.2",
+            "citation-key": "zaccoliniProspettivaColore",
+            "title": "Prospettiva del colore",
+            "author": [
+                {
+                    "family": "Zaccolini",
+                    "given": "Matteo"
+                }
+            ]
+        },
+        {
+            "id": "14061332/NIJ84J4B",
+            "type": "book",
+            "citation-key": "vinciTrattatoPitturaDi1651",
+            "language": "ita",
+            "publisher": "Giacomo Langlois",
+            "publisher-place": "Paris",
+            "title": "Trattato della pittura di Lionardo da Vinci, novamente dato in luce, con la vita dell'istesso autore, scritta da Rafaelle du Fresne, Si sono giunti i tre libri della pittura, & il trattato della statua di Leon Battista Alberti, con la vita del medesimo",
+            "URL": "https://bibliotheque-numerique.inha.fr/idurl/1/19014",
+            "author": [
+                {
+                    "family": "Vinci",
+                    "given": "Léonard de"
+                },
+                {
+                    "family": "Alberti",
+                    "given": "Leon Battista"
+                },
+                {
+                    "family": "Trichet Du Fresne",
+                    "given": "Raphaël"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1651
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/RNINMF5V",
+            "type": "book",
+            "citation-key": "pilesAbregeViePeintres1699",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "chez François Muguet",
+            "publisher-place": "Paris",
+            "shortTitle": "Abregé de la vie des peintres",
+            "source": "gallica.bnf.fr",
+            "title": "Abrégé de la vie des peintres, avec des reflexions sur leurs ouvrages, et un Traité du peintre parfait, de la connoissance des desseins, & de l'utilité des estampes",
+            "title-short": "Abregé de la vie des peintres",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k6568782t",
+            "author": [
+                {
+                    "family": "Piles",
+                    "given": "Roger de"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1699
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/RMRYVXG7",
+            "type": "book",
+            "citation-key": "teissierElogesHommesSavans1683",
+            "language": "fr",
+            "number-of-pages": "680",
+            "number-of-volumes": "4",
+            "publisher": "Jean Herman Widerhold",
+            "publisher-place": "Genève",
+            "source": "Google Books",
+            "title": "Les éloges des hommes savans, tirés de l'histoire de M. de Thou",
+            "URL": "https://play.google.com/books/reader?id=GOUfhJCF4kQC&pg=GBS.PP8&hl=fr",
+            "author": [
+                {
+                    "family": "Teissier",
+                    "given": "Antoine"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1683
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/CBVGZC79",
+            "type": "book",
+            "citation-key": "freartIdeaPerfezionePittura1809",
+            "collection-title": "Idée de la perfection de la peinture.Italian",
+            "number-of-pages": "XXXII, 96, 59, [1] p.",
+            "publisher": "Appresso Carli e compo. in Borgo SS. Apostoli",
+            "publisher-place": "Firenze",
+            "source": "HathiTrust",
+            "title": "Idea della perfezione della pittura di Mr. Rolando Freart",
+            "URL": "https://catalog.hathitrust.org/Record/010250870",
+            "author": [
+                {
+                    "family": "Fréart",
+                    "given": "Roland"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Moreni",
+                    "given": "Domenico"
+                }
+            ],
+            "translator": [
+                {
+                    "family": "Salvini",
+                    "given": "Anton Maria"
+                }
+            ],
+            "contributor": [
+                {
+                    "family": "Boni",
+                    "given": "Onofrio"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        4,
+                        29
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        "1809"
+                    ]
+                ],
+                "season": "MDCCCIX"
+            }
+        },
+        {
+            "id": "14061332/PTC9TS3K",
+            "type": "book",
+            "abstract": "La peinture parlante , de H. Pader,... -- 1653 -- livre",
+            "citation-key": "paderPeintureParlanteDediees1657",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "Arnaud Colomiez",
+            "publisher-place": "Toulouse",
+            "shortTitle": "La peinture parlante",
+            "source": "gallica.bnf.fr",
+            "title": "La peinture parlante, dédiées à Messieurs les peintres de l'Académie Royale de Paris",
+            "title-short": "La peinture parlante",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k6570462t",
+            "author": [
+                {
+                    "family": "Pader",
+                    "given": "Hilaire (1607-1677) Auteur du texte"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        4,
+                        29
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1657
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/DHJNZUFI",
+            "type": "book",
+            "abstract": "Traité sur la peinture pour en apprendre la téorie et se perfectionner dans la pratique , par Me Bernard Dupuy Du Grez,... -- 1699 -- livre",
+            "citation-key": "dupuydugrezTraitePeinturePour1699",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "chez la veuve de J. Pech & A. Pech",
+            "publisher-place": "Toulouse",
+            "source": "gallica.bnf.fr",
+            "title": "Traité sur la peinture pour en apprendre la téorie et se perfectionner dans la pratique",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k111861m",
+            "author": [
+                {
+                    "family": "Dupuy Du Grez",
+                    "given": "Bernard (1639-1720) Auteur du texte"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        4,
+                        29
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1699
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/KAIRDRWR",
+            "type": "book",
+            "call-number": "65358",
+            "citation-key": "lomazzoTrattatoDellartePittura1584",
+            "language": "ita",
+            "publisher": "Paolo Gottardo Pontio",
+            "publisher-place": "Milano",
+            "shortTitle": "Trattato",
+            "title": "Trattato dell'arte della pittura, scoltura, et architettura",
+            "title-short": "Trattato",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1118777?rk=21459;2",
+            "author": [
+                {
+                    "family": "Lomazzo",
+                    "given": "Giovanni Paolo"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2019,
+                        6,
+                        8
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1584
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/8UD2KRI2",
+            "type": "book",
+            "citation-key": "borghiniRiposoCuiPittura1584",
+            "language": "it",
+            "publisher": "Giorgio Marescotti",
+            "publisher-place": "Firenze",
+            "source": "Google Books",
+            "title": "Il riposo, in cui della pittura e della scultura si favella",
+            "URL": "https://books.google.it/books?id=cgFfAAAAcAAJ&printsec=frontcover&hl=it&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false",
+            "author": [
+                {
+                    "family": "Borghini",
+                    "given": "Raffaello"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1584
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/TTJRMDQN",
+            "type": "book",
+            "abstract": "Conversations sur la connoissance de la peinture, et sur le jugement qu'on doit faire des tableaux . Où par occasion il est parlé de la vie de Rubens, & de quelques-uns de ses plus beaux ouvrages -- 1677 -- livre",
+            "citation-key": "pilesConversationsConnoissancePeinture1677",
+            "license": "domaine public",
+            "publisher": "chez Nicolas Langlois",
+            "publisher-place": "Paris",
+            "shortTitle": "Conversations",
+            "source": "gallica.bnf.fr",
+            "title": "Conversations sur la connoissance de la peinture, et sur le jugement qu'on doit faire des tableaux",
+            "title-short": "Conversations",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k5821654d",
+            "author": [
+                {
+                    "family": "Piles",
+                    "given": "Roger de"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1677
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/BAF2W7CT",
+            "type": "book",
+            "citation-key": "felibienPrincipesLarchitectureSculpture1676",
+            "language": "FR",
+            "publisher": "chez Jean-Baptiste Coignard",
+            "publisher-place": "Paris",
+            "shortTitle": "Des principes",
+            "source": "gallica.bnf.fr",
+            "title": "Des principes de l'architecture, de la sculpture, de la peinture, et des autres arts qui en dépendent : avec un Dictionnaire des termes propres à chacun de ces arts",
+            "title-short": "Des principes",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k50597k",
+            "author": [
+                {
+                    "family": "Félibien",
+                    "given": "André"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1676
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/QQ234JG9",
+            "type": "book",
+            "citation-key": "lichtensteinConferencesLAcademieRoyale2006",
+            "number-of-volumes": "6",
+            "publisher": "Ecole Nationale des Beaux-Arts",
+            "publisher-place": "Paris",
+            "title": "Conférences de l'Académie royale de peinture et de sculpture",
+            "URL": "https://dfk-paris.org/fr/research-project/edition-des-conferences-de-l-academie-royale-de-peinture-et-de-sculpture-a-l",
+            "editor": [
+                {
+                    "family": "Lichtenstein",
+                    "given": "Jacqueline"
+                },
+                {
+                    "family": "Michel",
+                    "given": "Christian"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        "2006"
+                    ]
+                ],
+                "season": "2015"
+            }
+        },
+        {
+            "id": "14061332/WVFYU5BM",
+            "type": "book",
+            "call-number": "DE-612",
+            "citation-key": "vasariVitePiuEccellenti1966",
+            "number-of-volumes": "9",
+            "publisher": "Sansoni-S.P.E.S.",
+            "publisher-place": "Firenze",
+            "shortTitle": "Le Vite",
+            "source": "aleph.mpg.de Library Catalog",
+            "title": "Le Vite de' più eccellenti pittori, scultori e architettori nelle redazioni del 1550 e 1568",
+            "title-short": "Le Vite",
+            "author": [
+                {
+                    "family": "Vasari",
+                    "given": "Giorgio"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Barocchi",
+                    "given": "Paola"
+                },
+                {
+                    "family": "Bettarini",
+                    "given": "Rosanna"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        "1966"
+                    ]
+                ],
+                "season": "1987"
+            }
+        },
+        {
+            "id": "14061332/UHEJNTF7",
+            "type": "book",
+            "citation-key": "lomazzoScrittiSulleArti1973",
+            "collection-title": "Raccolta pisana di saggi e studi",
+            "number-of-volumes": "2",
+            "publisher": "Marchi & Bertolli",
+            "publisher-place": "Firenze",
+            "title": "Scritti sulle arti",
+            "author": [
+                {
+                    "family": "Lomazzo",
+                    "given": "Giovanni Paolo"
+                }
+            ],
+            "editor": [
+                {
+                    "family": "Ciardi",
+                    "given": "Roberto Paolo"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        "1973"
+                    ]
+                ],
+                "season": "1975"
+            }
+        },
+        {
+            "id": "14061332/UUISYZMZ",
+            "type": "book",
+            "abstract": "Della forma delle Muse , cavato da gli antichi autori greci et latini... di Gio. Paolo Lomazzi,... -- 1591 -- livre",
+            "citation-key": "lomazzoFormaMuseCavato1591",
+            "language": "FR",
+            "license": "domaine public",
+            "source": "gallica.bnf.fr",
+            "title": "Della forma delle Muse , cavato dagli antichi autori greci et latini, opera utilissima a pittori e scultori",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k85919q",
+            "author": [
+                {
+                    "family": "Lomazzo",
+                    "given": "Giovanni Paolo"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        5,
+                        10
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1591
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/7U5CF9NL",
+            "type": "book",
+            "citation-key": "zuccariLIdeaPittoriScultori1607",
+            "language": "ita",
+            "number-of-volumes": "2",
+            "publisher": "per Agostino Disserolio",
+            "publisher-place": "Torino",
+            "source": "gallica.bnf.fr",
+            "title": "L'Idea de' pittori, scultori ed architetti",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k111901v.image ; https://gallica.bnf.fr/ark:/12148/bpt6k111901v.image",
+            "author": [
+                {
+                    "family": "Zuccari",
+                    "given": "Federico"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2019,
+                        1,
+                        19
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1607
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/7PH9DFWS",
+            "type": "book",
+            "citation-key": "zuccariLetteraPrencipiSignori1605",
+            "language": "it",
+            "note": "Google-Books-ID: 7gI2JjYKrNsC",
+            "publisher": "per Francesco Osanna",
+            "publisher-place": "Mantova",
+            "shortTitle": "Lettera a prencipi",
+            "source": "Google Books",
+            "title": "Lettera a prencipi et signori amatori del dissegno, pittura, scultura, et architettura : scritta dal cauaglier Federico Zuccaro, nell'Academia Insensata detto il Sonnacchioso. Con un lamento della pittura, opera dell'istesso",
+            "title-short": "Lettera a prencipi",
+            "URL": "https://books.google.it/books?id=7gI2JjYKrNsC&printsec=frontcover&hl=fr&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false",
+            "author": [
+                {
+                    "family": "Zuccari",
+                    "given": "Federico"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1605
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/ITCTW98X",
+            "type": "book",
+            "citation-key": "zuccariOrigineProgressoDellAcademia1604",
+            "language": "it",
+            "publisher": "Pietro Bartoli",
+            "publisher-place": "Pavia",
+            "shortTitle": "Origine et progresso",
+            "source": "Google Books",
+            "title": "Origine et progresso dell'Academia del Dissegno, de pittori, scultori & architetti di Roma",
+            "title-short": "Origine et progresso",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k111903m",
+            "author": [
+                {
+                    "family": "Zuccari",
+                    "given": "Federico"
+                },
+                {
+                    "family": "Alberti",
+                    "given": "Romano"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1604
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/B9DCNIN4",
+            "type": "book",
+            "abstract": "Cours de peinture par principes , composé par M. de Piles -- 1708 -- livre",
+            "citation-key": "pilesCoursPeinturePar1708",
+            "license": "domaine public",
+            "publisher": "Jacques Estienne",
+            "publisher-place": "Paris",
+            "source": "gallica.bnf.fr",
+            "title": "Cours de peinture par principes",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k1051278h",
+            "author": [
+                {
+                    "family": "Piles",
+                    "given": "Roger de"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        2,
+                        4
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1708
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/STS7FS7Y",
+            "type": "book",
+            "abstract": "Idee de la perfection de la peinture demonstree par les principes de l'art , et par des exemples conformes aux observations que Pline et Quintilien ont faites sur les plus celebres tableaux des anciens peintres, mis en paralelle à quelques ouvrages de nos meilleurs peintres modernes, Leonard de Vinci, Raphael, Jules Romain, et le Poussin. Par Roland Freart sieur de Chambray -- 1662 -- livre",
+            "citation-key": "freartdechambrayIdeePerfectionPeinture1662",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "Jacques Ysambart",
+            "publisher-place": "Le Mans",
+            "shortTitle": "dee de la perfection de la peinture",
+            "source": "gallica.bnf.fr",
+            "title": "Idee de la perfection de la peinture demonstree par les principes de l'art , et par des exemples conformes aux observations que Pline et Quintilien ont faites sur les plus celebres tableaux des anciens peintres, mis en paralelle à quelques ouvrages de nos meilleurs peintres modernes, Leonard de Vinci, Raphael, Jules Romain, et le Poussin",
+            "title-short": "dee de la perfection de la peinture",
+            "URL": "https://gallica.bnf.fr/ark:/12148/btv1b8626823q",
+            "author": [
+                {
+                    "family": "Fréart de Chambray",
+                    "given": "Roland"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1662
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/BB99GUYW",
+            "type": "book",
+            "citation-key": "lomazzoIdeaTempioPittura1590",
+            "language": "français, italien",
+            "publisher": "Paolo Gottardo Pontio",
+            "publisher-place": "Milano",
+            "title": "Idea del tempio della pittura",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k111876v/f2.item",
+            "author": [
+                {
+                    "family": "Lomazzo",
+                    "given": "Giovanni Paolo"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1590
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/YBZ494ZR",
+            "type": "chapter",
+            "citation-key": "agucchiTrattatoPittura1646",
+            "container-title": "Diverse figure al numero di ottanta, Disegnate di penna nell'hore di ricreatione da Annibale Carracci intagliate in rame, e cavate dagli originali da Simone Guilino parigino, dedicate a tutti i virtuosi, et intendenti della professione della pittura e del disegno",
+            "page": "3-22",
+            "publisher": "Lodovico Grignani",
+            "publisher-place": "Roma",
+            "title": "Trattato della Pittura",
+            "author": [
+                {
+                    "family": "Agucchi",
+                    "given": "Giovan Battista"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1646
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/IWHS7HQJ",
+            "type": "chapter",
+            "citation-key": "agucchiTrattatoPittura1977",
+            "container-title": "Studies in Seicento art and theory",
+            "ISBN": "978-0-8371-4743-7",
+            "language": "eng",
+            "page": "233-275",
+            "publisher": "Greenwood Press",
+            "publisher-place": "[1947], Westport, Connecticut",
+            "source": "aleph.mpg.de Library Catalog",
+            "title": "Trattato della pittura",
+            "editor": [
+                {
+                    "family": "Mahon",
+                    "given": "Denis"
+                }
+            ],
+            "author": [
+                {
+                    "family": "Agucchi",
+                    "given": "Giovanni Battista"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1977
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/YT2HGQ2Z",
+            "type": "book",
+            "citation-key": "felibienEntretiensViesOuvrages1685",
+            "license": "domaine public",
+            "publisher": "Cramoisy",
+            "publisher-place": "Paris",
+            "shortTitle": "Entretiens",
+            "source": "gallica.bnf.fr",
+            "title": "Entretiens sur les vies et sur les ouvrages des plus excellens peintres anciens et modernes",
+            "title-short": "Entretiens",
+            "author": [
+                {
+                    "family": "Félibien",
+                    "given": "André"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        "1685"
+                    ]
+                ],
+                "season": "1688"
+            }
+        },
+        {
+            "id": "14061332/FF2JZE4V",
+            "type": "book",
+            "citation-key": "vasariVitePiuEccellenti1550",
+            "number-of-volumes": "2",
+            "publisher-place": "Florence",
+            "title": "Le vite de' più eccellenti architetti, pittori, et scultori italiani, da Cimabue insino a' tempi nostri, descritte in lingua toscana",
+            "author": [
+                {
+                    "family": "Vasari",
+                    "given": "Giorgio"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1550
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/LCXUMQS3",
+            "type": "book",
+            "abstract": "Varchi (1546), Pino (1548), Dolce (1557), Danti (1567), Sorte (1553) ; Gilio (1564), Paleotti (1582), Aldrovandi (1582) ; Borromeo (1577), Ammannati (1582), Bocchi (1584), Alberti (1585), Comanini (1591)",
+            "citation-key": "barocchiTrattatiDarteCinquecento1960",
+            "language": "italien",
+            "number-of-volumes": "3",
+            "publisher": "G. Laterza & figli",
+            "publisher-place": "Bari",
+            "shortTitle": "Trattati d'arte del Cinquecento",
+            "source": "Library Catalog - www.sudoc.abes.fr",
+            "title": "Trattati d'arte del Cinquecento: fra Manierismo e Controriforma",
+            "title-short": "Trattati d'arte del Cinquecento",
+            "author": [
+                {
+                    "family": "Barocchi",
+                    "given": "Paola"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        "1960"
+                    ]
+                ],
+                "season": "1962"
+            }
+        },
+        {
+            "id": "14061332/FIDAQ4I5",
+            "type": "book",
+            "abstract": "Les images, ou Tableaux de platte peinture de Philostrate Lemnien ,... mis en françois par Blaise de Vigénère,... avec des arguments et annotations sur chacun d'iceux... -- 1597 -- livre",
+            "citation-key": "devigenereImagesOuTableaus1597",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "Abel Langelier",
+            "publisher-place": "Paris",
+            "source": "gallica.bnf.fr",
+            "title": "Les images ou tableaus de platte peinture de Philostrate Lemnien sophiste grec",
+            "URL": "https://gallica.bnf.fr/ark:/12148/bpt6k122820c",
+            "author": [
+                {
+                    "family": "de Vigenère",
+                    "given": "Blaise"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1597
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/C88BKIYJ",
+            "type": "book",
+            "abstract": "Paolo Giovio\nGiorgio Vasari\nGiovan Paolo Lomazzo\nAntonio Possevino\nLuca Facioli\nLeonardo\nEnrico Cornelio Agrippa\nLeonardo\nBaldesar Castiglione\nGiorgio Vasari \nAgnolo Bronzino\nBattista Tasso\nTribolo\nBenedetto Varchi \nFrancesco Dolanda\nBenedetto Varchi\nLodovico Castelvetro\nBaldesar Castiglione\nSperone Speroni\nBenedetto Varchi\nGabriele Paleotti\nFrancesco De Vieri Detto Il Verino Secondo\nGregorio Comanini\nLeonardo\nPomponio Gaurico\nMario Equicola\nBernardino Cirillo\nFrancesco Dolanda\nGiovambattista Celli\nGiovanni Andrea Gilio\nGabriele Paleotti 36\nRaffaele Borghini\nGiovan Paolo Lomazzo\nRomano Alberti\nGiovan Battista Armenini\nVincenzio Galilei\nGregorio Comanini\nAntonio Possevino\nAntoni Francesco Doni\nPietro Aretino\nVincenzio Borghini\nRaffaele Borghini\nGiovan Paolo Lomazzo\nFederico Zuccari\nGalileo Galilei\nLeonardo\nFrancesco Lancilotti\nEnrico Cornelio Agrippa\nMichelangelo Biondo\nLodovico Dolce\nGiovanni Andrea Gilio\nBartolomeo Maranta\nGabriele Paleotti\nUlisse Aldrovandi\nBernardino Campi\nRomano Alberti\nGiovan Battista Armenini\nFrancesco Bocchi\nFederico Zuccari",
+            "citation-key": "barocchiScrittiDArteCinquecento1971",
+            "language": "it",
+            "number-of-volumes": "3",
+            "publisher": "Ricciardi",
+            "publisher-place": "Milano",
+            "source": "Google Books",
+            "title": "Scritti d'Arte del Cinquecento",
+            "author": [
+                {
+                    "family": "Barocchi",
+                    "given": "Paola"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1971
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/3BHLYMQ6",
+            "type": "book",
+            "abstract": "Cote du document : 8 T 1537 INV 4098 RES (P.2)\n\n[8] f. ; in-8\n\nNotice Sudoc",
+            "citation-key": "anonymeOperaNuovaIntitolata1500",
+            "language": "ita",
+            "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+            "number-of-pages": "40",
+            "source": "Internet Archive",
+            "title": "Opera nuova intitolata Edificio di ricette. Nella quale si contengono molte & varie gentilezze, esperimentate per eccelentissimi & famosissimi huomini. Stampata nuovamente.",
+            "URL": "http://archive.org/details/8T1537INV4098RES_P2",
+            "author": [
+                {
+                    "family": "Anonyme",
+                    "given": ""
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        2,
+                        4
+                    ]
+                ]
+            },
+            "issued": {
+                "literal": "15XX"
+            }
+        },
+        {
+            "id": "14061332/HP9AJIH4",
+            "type": "book",
+            "abstract": "Optique de portraiture et peinture, en deux parties... ensemble les plus curieuses et considérables questions qui ayent esté proposées jusques à présent sur la portraiture et peinture, avec leurs solutions, par Grégoire Huret,... -- 1670 -- livre",
+            "citation-key": "huretOptiquePortraiturePeinture1670",
+            "license": "domaine public",
+            "publisher": "chez l'autheur",
+            "publisher-place": "Paris",
+            "shortTitle": "Optique",
+            "source": "gallica.bnf.fr",
+            "title": "Optique de portraiture et peinture, en deux parties",
+            "title-short": "Optique",
+            "URL": "https://gallica.bnf.fr/ark:/12148/btv1b8612087c",
+            "author": [
+                {
+                    "family": "Huret",
+                    "given": "Grégoire"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1670
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/FBM8BXGD",
+            "type": "book",
+            "citation-key": "lebicheurTraictePerspectiveFaict1660",
+            "language": "Français",
+            "license": "source : Institut national d'histoire de l'art (France) - licence : Attribution 4.0 International (CC BY 4.0)",
+            "publisher": "Jollain",
+            "publisher-place": "Paris",
+            "title": "Traicté de perspective faict par un peintre de l'Académie Royale",
+            "author": [
+                {
+                    "family": "Le Bicheur",
+                    "given": "Jacques"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1660
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/BG9ZBJK4",
+            "type": "book",
+            "abstract": "Traité des pratiques geometrales et perspectives, enseignées dans l'Academie royale de la peinture et sculpture . Par A. Bosse. Tres utiles pour ceux qui desirent exceller en ces arts, & autres, où il faut employer la regle & le compas. -- 1665 -- livre",
+            "citation-key": "bosseTraitePratiquesGeometrales1665",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "chez l'auteur",
+            "publisher-place": "Paris",
+            "source": "gallica.bnf.fr",
+            "title": "Traité des pratiques geometrales et perspectives, enseignées dans l'Academie royale de la peinture et sculpture",
+            "URL": "https://gallica.bnf.fr/ark:/12148/btv1b8454348j",
+            "author": [
+                {
+                    "family": "Bosse",
+                    "given": "Abraham"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1665
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/ADDE7ETD",
+            "type": "book",
+            "abstract": "La Manière universelle de M. Desargues,... pour poser l'essieu et placer les heures et autres choses aux cadrans au soleil, par A. Bosse,... -- 1643 -- livre",
+            "citation-key": "bosseManiereUniverselleDesargues1643",
+            "language": "FR",
+            "license": "domaine public",
+            "publisher": "Pierre Des-Hayes",
+            "publisher-place": "Paris",
+            "shortTitle": "La manière universelle",
+            "source": "gallica.bnf.fr",
+            "title": "La manière universelle de M. Desargues, lyonnois pour poser l'essieu & placer les heures & autres choses aux cadrans au soleil",
+            "title-short": "La manière universelle",
+            "URL": "https://gallica.bnf.fr/ark:/12148/btv1b86120362",
+            "author": [
+                {
+                    "family": "Bosse",
+                    "given": "Abraham"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1643
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/LF6VVN2Y",
+            "type": "book",
+            "citation-key": "lomazzoTraicteProportionNaturelle1649",
+            "license": "domaine public",
+            "publisher": "Arnaud Colomiez",
+            "publisher-place": "Toulouse",
+            "shortTitle": "Traicté de la proportion naturelle et artificielle des choses",
+            "source": "gallica.bnf.fr",
+            "title": "Traicté de la proportion naturelle et artificielle des choses par Jean Pol Lomazzo peintre milanois. Ouvrage nécessaire aux peintres, sculpteurs, graveurs, & à tous ceux qui prétendent à la perfection du dessein. Traduit de l'italien en françois par Hilaire Pader Tolosain, peintre de l'Altesse du Sérénissime Prince Maurice de Savoye",
+            "title-short": "Traicté de la proportion naturelle et artificielle des choses",
+            "URL": "https://gallica.bnf.fr/ark:/12148/btv1b86266498",
+            "author": [
+                {
+                    "family": "Lomazzo",
+                    "given": "Giovanni Paolo (1538-1600) Auteur du texte"
+                }
+            ],
+            "translator": [
+                {
+                    "family": "Pader",
+                    "given": "Hilaire"
+                }
+            ],
+            "accessed": {
+                "date-parts": [
+                    [
+                        2023,
+                        1,
+                        30
+                    ]
+                ]
+            },
+            "issued": {
+                "date-parts": [
+                    [
+                        1649
+                    ]
+                ]
+            }
+        },
+        {
+            "id": "14061332/T5JD2IKX",
+            "type": "book",
+            "abstract": "Traitté de la peinture, de Léonard de Vinci , donné au public et traduit d'italien en françois par R. F. S. D. C. -- 1651 -- livre",
+            "citation-key": "vinciTraittePeintureLeonard1651",
+            "license": "domaine public",
+            "publisher": "Jacques Langlois",
+            "publisher-place": "Paris",
+            "source": "gallica.bnf.fr",
+            "title": "Traitté de la peinture, de Léonard de Vinci donné au public et traduit d'italien en françois par R. F. S. D. C.",
+            "URL": "https://gallica.bnf.fr/ark:/12148/btv1b86207616/f13.item",
+            "author": [
+                {
+                    "family": "Vinci",
+                    "given": "Léonard de"
+                }
+            ],
+            "translator": [
+                {
+                    "family": "Fréart de Chambray",
+                    "given": "Roland"
+                }
+            ],
+            "issued": {
+                "date-parts": [
+                    [
+                        1651
+                    ]
+                ]
+            }
         }
     ]
 }
