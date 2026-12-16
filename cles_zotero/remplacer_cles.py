@@ -24,7 +24,7 @@ from pathlib import Path
 
 # ============================ CONFIGURATION ============================
 # Chemin vers le dossier corpus (contenant Peinture, Architecture, Perspective...)
-CORPUS_DIR = Path("corpus")
+CORPUS_DIR = Path("../../corpus")
 
 # Chemin vers le fichier JSON exporté de Zotero
 JSON_PATH = Path("export-data.json")
