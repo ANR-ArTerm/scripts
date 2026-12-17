@@ -24,14 +24,14 @@ from pathlib import Path
 
 # ============================ CONFIGURATION ============================
 # Chemin vers le dossier corpus (contenant Peinture, Architecture, Perspective...)
-CORPUS_DIR = Path("../../corpus")
+CORPUS_DIR = Path("../../cahier_des_charges/corpus")
 
 # Chemin vers le fichier JSON exporté de Zotero
 JSON_PATH = Path("export-data.json")
 
 # True  : simulation, rien n'est modifié (affiche seulement ce qui changerait)
 # False : applique réellement les modifications
-DRY_RUN = False
+DRY_RUN = True
 
 # True : crée un fichier .bak à côté de chaque fichier modifié
 BACKUP = True
